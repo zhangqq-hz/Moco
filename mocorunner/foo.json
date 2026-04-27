@@ -1,0 +1,57 @@
+[{
+  "description": "get请求",
+  "request": {
+    "uri": "/login/1",
+    "method": "get",
+    "queries": {
+      "username": "123",
+      "password":"456"
+    }
+  },
+  "response": {
+    "text": "登录成功",
+    "headers":{
+      "Content-Type":"text/html;charset=utf-8"
+    }
+  }
+},
+  {
+    "description": "post请求",
+    "request": {
+      "uri": "/login/2",
+      "method": "post",
+      "forms": {
+        "username": "123",
+        "password":"456"
+      }
+    },
+    "response": {
+      "status": "200",
+      "json":{
+        "code": 0,"message":"success","data": "{key:value}"
+      }
+    }
+  },{
+  "description": "post请求json格式",
+  "request": {
+    "uri": "/login/2",
+    "method": "post",
+    "headers": {
+      "Content-Type":"application/json;charset=utf-8"
+    },
+    "json": {
+      "username": "1234",
+      "password":"5678"
+    }
+  },"response": {
+    "json": {
+      "code": 100000,
+      "message": "登录成功",
+      "time": "2021/06/15 10:04:49"
+    },
+    "headers": {
+      "Content-Type":"application/json;charset=utf-8"
+    }
+  }
+}
+]
